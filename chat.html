@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat IA - GeniusCode</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="website icon" href="/imagem/Design_Sem_Nome_-_1-removebg-preview (1).png">
+
+</head>
+<body>
+    <div id="app" class="chat-page">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <a href="index.html"><img src="/imagem/Design_Sem_Nome_-_1-removebg-preview (1).png" width="50"></a>  <p>GeniusCode</p>
+
+            </div>
+
+
+            <div class="sidebar-footer">
+                <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+                <a href="" class="user-profile">
+                    <div class="user-avatar">👤</div>
+                    <div class="user-info">
+                        <div class="user-name" id="sidebarUserName">Usuário</div>
+                        <div class="user-email" id="sidebarUserEmail">email@example.com</div>
+                    </div>
+                </a>
+                <button class="btn btn-outline btn-small" onclick="logout()">Sair</button>
+            </div>
+        </aside>
+
+        <main class="chat-container">
+            <header class="chat-header">
+            </header>
+            <main class="chat-container">
+            <div class="messages-container" id="messagesContainer">
+                <div class="message-group welcome">
+                    <div class="message assistant">
+                        <div class="message-content">
+                             <center><img src="/imagem/Design_Sem_Nome_-_1-removebg-preview (1).png" width="200"></center>
+                            <h3>Olá! Sou o GeniusCode</h3>
+                            <p>Sou um assistente inteligente especializado em desenvolvimento web.</p>
+                            <p>Como posso ajudá-lo hoje?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </main>
+            <div class="chat-input-area">
+                <div class="input-wrapper">
+                    <textarea 
+                        id="messageInput" 
+                        class="chat-input"
+                        placeholder="Digite sua pergunta ou descreva o que você quer criar... (Shift + Enter para nova linha)"
+                        rows="1"
+                    ></textarea>
+                    <div class="input-actions">
+                        <button class="btn btn-icon" title="Enviar" onclick="sendMessage()">
+                            <span id="sendBtn">➤</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="input-info">
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+    
+    <script type="module" src="chat.js"></script>  
+    <script src="ai.js"></script>  
+</body>
+</html>

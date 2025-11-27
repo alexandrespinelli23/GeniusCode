@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - GeniusCode</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app" class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <a href="home.html" class="logo-section">
+                    <div class="logo-icon">&lt;/&gt;</div>
+                    <span class="logo-text">GeniusCode</span>
+                </a>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="home.html" class="nav-item active">
+                    <span class="icon">🏠</span>
+                    <span>Dashboard</span>
+                </a>
+                <a href="chat.html" class="nav-item">
+                    <span class="icon">💬</span>
+                    <span>Chat IA</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="icon">📝</span>
+                    <span>Histórico</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="icon">⭐</span>
+                    <span>Favoritos</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="icon">⚙️</span>
+                    <span>Configurações</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="perfil.html" class="user-profile">
+                    <div class="user-avatar">👤</div>
+                    <div class="user-info">
+                        <div class="user-name" id="sidebarUserName">Usuário</div>
+                        <div class="user-email" id="sidebarUserEmail">email@example.com</div>
+                    </div>
+                </a>
+                <button class="btn btn-outline btn-small" onclick="logout()">Sair</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="dashboard-header">
+                <div class="header-left">
+                    <h1>Bem-vindo ao GeniusCode</h1>
+                    <p id="headerSubtitle">Pronto para criar algo incrível?</p>
+                </div>
+                <div class="header-right">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Buscar...">
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="dashboard-content">
+                <!-- Stats Cards -->
+                <section class="stats-section">
+                    <h2>Seus Dados</h2>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">💬</div>
+                            <div class="stat-info">
+                                <div class="stat-label">Conversas</div>
+                                <div class="stat-value">12</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">📝</div>
+                            <div class="stat-info">
+                                <div class="stat-label">Códigos Gerados</div>
+                                <div class="stat-value">48</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">⭐</div>
+                            <div class="stat-info">
+                                <div class="stat-label">Favoritos</div>
+                                <div class="stat-value">7</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">🔥</div>
+                            <div class="stat-info">
+                                <div class="stat-label">Sequência</div>
+                                <div class="stat-value">5 dias</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Quick Actions -->
+                <section class="quick-actions">
+                    <h2>Ações Rápidas</h2>
+                    <div class="actions-grid">
+                        <a href="chat.html" class="action-card">
+                            <div class="action-icon">💻</div>
+                            <h3>Gerar Código</h3>
+                            <p>Descreva o que você quer e receba código pronto</p>
+                        </a>
+                        <a href="chat.html" class="action-card">
+                            <div class="action-icon">🔍</div>
+                            <h3>Analisar Código</h3>
+                            <p>Cole seu código e receba análise detalhada</p>
+                        </a>
+                        <a href="chat.html" class="action-card">
+                            <div class="action-icon">⚡</div>
+                            <h3>Otimizar</h3>
+                            <p>Melhore a performance do seu código</p>
+                        </a>
+                        <a href="chat.html" class="action-card">
+                            <div class="action-icon">📚</div>
+                            <h3>Aprender</h3>
+                            <p>Entenda conceitos com exemplos práticos</p>
+                        </a>
+                    </div>
+                </section>
+
+                <!-- Recent Activity -->
+                <section class="recent-activity">
+                    <h2>Atividade Recente</h2>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <div class="activity-icon">💬</div>
+                            <div class="activity-info">
+                                <div class="activity-title">Chat: "Como criar um botão em HTML?"</div>
+                                <div class="activity-time">Há 2 horas</div>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">📝</div>
+                            <div class="activity-info">
+                                <div class="activity-title">Código gerado: Formulário de contato</div>
+                                <div class="activity-time">Há 5 horas</div>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">⭐</div>
+                            <div class="activity-info">
+                                <div class="activity-title">Adicionado aos favoritos: Menu responsivo</div>
+                                <div class="activity-time">Ontem</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tips Section -->
+                <section class="tips-section">
+                    <h2>Dicas do Dia</h2>
+                    <div class="tips-grid">
+                        <div class="tip-card">
+                            <h3>💡 Use Prompts Específicos</h3>
+                            <p>Quanto mais detalhado seu prompt, melhor será a resposta da IA. Inclua contexto, requisitos e exemplos.</p>
+                        </div>
+                        <div class="tip-card">
+                            <h3>🎯 Explore Análise de Código</h3>
+                            <p>Cole seu código e deixe a IA analisar. Você receberá sugestões de melhorias e otimizações.</p>
+                        </div>
+                        <div class="tip-card">
+                            <h3>📚 Aprenda com Exemplos</h3>
+                            <p>Peça para a IA explicar conceitos com exemplos práticos. É uma ótima forma de aprender.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        // Verificar autenticação
+        document.addEventListener('DOMContentLoaded', function() {
+            const user = JSON.parse(localStorage.getItem('geniusCodeUser'));
+            if (!user) {
+                window.location.href = 'login.html';
+                return;
+            }
+            
+            // Atualizar UI com dados do usuário
+            document.getElementById('sidebarUserName').textContent = user.name || 'Usuário';
+            document.getElementById('sidebarUserEmail').textContent = user.email || 'email@example.com';
+            document.getElementById('headerSubtitle').textContent = `Olá, ${user.name}! 👋`;
+        });
+
+        function logout() {
+            localStorage.removeItem('geniusCodeUser');
+            window.location.href = 'index.html';
+        }
+    </script>
+</body>
+</html>

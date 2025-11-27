@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil - GeniusCode</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app" class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <a href="home.html" class="logo-section">
+                    <div class="logo-icon">&lt;/&gt;</div>
+                    <span class="logo-text">GeniusCode</span>
+                </a>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="home.html" class="nav-item">
+                    <span class="icon">🏠</span>
+                    <span>Dashboard</span>
+                </a>
+                <a href="chat.html" class="nav-item">
+                    <span class="icon">💬</span>
+                    <span>Chat IA</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="icon">📝</span>
+                    <span>Histórico</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="icon">⭐</span>
+                    <span>Favoritos</span>
+                </a>
+                <a href="perfil.html" class="nav-item active">
+                    <span class="icon">⚙️</span>
+                    <span>Configurações</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="perfil.html" class="user-profile">
+                    <div class="user-avatar">👤</div>
+                    <div class="user-info">
+                        <div class="user-name" id="sidebarUserName">Usuário</div>
+                        <div class="user-email" id="sidebarUserEmail">email@example.com</div>
+                    </div>
+                </a>
+                <button class="btn btn-outline btn-small" onclick="logout()">Sair</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="dashboard-header">
+                <div class="header-left">
+                    <h1>Configurações da Conta</h1>
+                    <p>Gerencie seu perfil e preferências</p>
+                </div>
+            </header>
+
+            <!-- Profile Content -->
+            <div class="dashboard-content">
+                <!-- Profile Section -->
+                <section class="settings-section">
+                    <h2>Perfil</h2>
+                    <div class="profile-card">
+                        <div class="profile-avatar">👤</div>
+                        <div class="profile-info">
+                            <div class="profile-field">
+                                <label>Nome</label>
+                                <input type="text" id="profileName" value="Seu Nome">
+                            </div>
+                            <div class="profile-field">
+                                <label>Email</label>
+                                <input type="email" id="profileEmail" value="seu@email.com">
+                            </div>
+                            <div class="profile-field">
+                                <label>Nível de Experiência</label>
+                                <select id="profileExperience">
+                                    <option value="beginner">Iniciante</option>
+                                    <option value="intermediate" selected>Intermediário</option>
+                                    <option value="advanced">Avançado</option>
+                                    <option value="expert">Especialista</option>
+                                </select>
+                            </div>
+                            <button class="btn btn-primary">Salvar Alterações</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Subscription Section -->
+                <section class="settings-section">
+                    <h2>Plano</h2>
+                    <div class="subscription-card">
+                        <div class="plan-info">
+                            <h3>Plano Básico</h3>
+                            <p>Grátis</p>
+                            <ul class="plan-features">
+                                <li>✓ 10 requisições/dia</li>
+                                <li>✓ Geração de código básica</li>
+                                <li>✓ Análise de código</li>
+                            </ul>
+                        </div>
+                        <div class="plan-action">
+                            <a href="#" class="btn btn-primary">Fazer Upgrade</a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Security Section -->
+                <section class="settings-section">
+                    <h2>Segurança</h2>
+                    <div class="security-options">
+                        <div class="security-item">
+                            <div class="security-info">
+                                <h3>Alterar Senha</h3>
+                                <p>Atualize sua senha regularmente</p>
+                            </div>
+                            <button class="btn btn-outline">Alterar</button>
+                        </div>
+                        <div class="security-item">
+                            <div class="security-info">
+                                <h3>Autenticação de Dois Fatores</h3>
+                                <p>Adicione uma camada extra de segurança</p>
+                            </div>
+                            <button class="btn btn-outline">Ativar</button>
+                        </div>
+                        <div class="security-item">
+                            <div class="security-info">
+                                <h3>Sessões Ativas</h3>
+                                <p>Gerencie seus dispositivos conectados</p>
+                            </div>
+                            <button class="btn btn-outline">Ver</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Preferences Section -->
+                <section class="settings-section">
+                    <h2>Preferências</h2>
+                    <div class="preferences">
+                        <div class="preference-item">
+                            <div class="preference-info">
+                                <h3>Tema</h3>
+                                <p>Escolha entre tema claro ou escuro</p>
+                            </div>
+                            <select class="preference-select">
+                                <option>Claro</option>
+                                <option>Escuro</option>
+                                <option>Automático</option>
+                            </select>
+                        </div>
+                        <div class="preference-item">
+                            <div class="preference-info">
+                                <h3>Notificações</h3>
+                                <p>Receba atualizações sobre sua conta</p>
+                            </div>
+                            <label class="toggle">
+                                <input type="checkbox" checked>
+                                <span></span>
+                            </label>
+                        </div>
+                        <div class="preference-item">
+                            <div class="preference-info">
+                                <h3>Email Marketing</h3>
+                                <p>Receba dicas e novidades</p>
+                            </div>
+                            <label class="toggle">
+                                <input type="checkbox">
+                                <span></span>
+                            </label>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Danger Zone -->
+                <section class="settings-section danger-zone">
+                    <h2>Zona de Perigo</h2>
+                    <div class="danger-options">
+                        <div class="danger-item">
+                            <div class="danger-info">
+                                <h3>Excluir Conta</h3>
+                                <p>Remova permanentemente sua conta e todos os dados</p>
+                            </div>
+                            <button class="btn btn-danger">Excluir</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const user = JSON.parse(localStorage.getItem('geniusCodeUser'));
+            if (!user) {
+                window.location.href = 'login.html';
+                return;
+            }
+            
+            document.getElementById('sidebarUserName').textContent = user.name || 'Usuário';
+            document.getElementById('sidebarUserEmail').textContent = user.email || 'email@example.com';
+            document.getElementById('profileName').value = user.name || '';
+            document.getElementById('profileEmail').value = user.email || '';
+        });
+
+        function logout() {
+            localStorage.removeItem('geniusCodeUser');
+            window.location.href = 'index.html';
+        }
+    </script>
+</body>
+</html>

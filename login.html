@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - GeniusCode</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="website icon" href="/imagem/Design_Sem_Nome_-_1-removebg-preview (1).png">
+</head>
+<body class="auth-page">
+    <div id="app">
+        <header class="header">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo-section">
+                       
+                        <a href="index.html"><img src="/imagem/Design_Sem_Nome_-_1-removebg-preview (1).png" width="100"></a>
+                    </div>
+                    <div class="header-actions">
+                        <a href="login.html" class="btn btn-outline">Entrar</a>
+                        <a href="cadastro.html" class="btn btn-primary">Cadastre-se</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="auth-container">
+            <div class="auth-card">
+                <div class="auth-header">
+                    <h1>Bem-vindo de volta</h1>
+                    <p>Faça login para acessar seu assistente de IA</p>
+                </div>
+
+                <form class="auth-form" id="loginForm">
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            placeholder="seu@email.com"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Senha</label>
+                        <input 
+                            type="password" 
+                            id="password" 
+                            name="password" 
+                            placeholder="••••••••"
+                            required
+                        >
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block btn-lg">
+                        Entrar
+                    </button>
+                </form>
+                <div class="auth-footer">
+                    <p>Não tem uma conta? <a href="cadastro.html" class="link-accent">Cadastre-se aqui</a></p>
+                </div>
+            </div>
+
+            <div class="auth-side">
+                <img src="/imagem/Design_Sem_Nome_-_1-removebg-preview (1).png" width="250">
+            </div>
+        </div>
+    </div>
+    <footer class="footer"><br><br><br><br><br></footer>
+        <script type="module" src="firebase.js"></script>
+        <script src="app.js"></script>
+</body>
+</html>
